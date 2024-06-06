@@ -11,7 +11,7 @@
 ### 【地址1】：https://91huisuo.buzz
 
 ### 女仆公馆地址发布页
-### 【地址1】：https://nvpugg60.buzz
+### 【地址1】：https://woxhkannvpushuji.buzz/haoshu
 
 ### 男人藏精阁地址发布页
 ### 【地址1】：https://nanrencjg50.buzz/cjg
