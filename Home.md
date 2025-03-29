@@ -5,16 +5,16 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 脱裤吧地址发布页
-### 【地址1】：https://taubockduebfa88.buzz/hhok
+### 【地址1】：https://tuobakubatuo.buzz/hhok
 
 ### 女仆公馆地址发布页
-### 【地址1】：https://91huisuo.buzz
+### 【地址1】：https://92h29s88uiou.buzz/haook
 
 ### 男人藏精阁地址发布页
-### 【地址1】：https://nanrencjg50.buzz/cjg
+### 【地址1】：https://nancjgren65.buzz/cjg
 
 ### 超级福利社区地址发布页
-### 【地址1】：https://chaojifuli73.buzz
+### 【地址1】：https://chaojifuli78.buzz/chaook
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
