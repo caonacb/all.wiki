@@ -5,16 +5,28 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 脱裤吧地址发布页
-### 【地址1】：https://tuobakubatuo.buzz/hhok
+### 【地址1】：<a href="https://tuobakubatuo.buzz/hhok" target="_blank">https://tuobakubatuo.buzz/hhok</a>
 
 ### 女仆公馆地址发布页
-### 【地址1】：https://92h29s88uiou.buzz/haook
+### 【地址1】：<a href="https://92h29s88uiou.buzz/haook" target="_blank">https://92h29s88uiou.buzz/haook</a>
 
 ### 男人藏精阁地址发布页
-### 【地址1】：https://nancjgren65.buzz/cjg
+### 【地址1】：<a href="https://nancjgren65.buzz/cjg" target="_blank">https://nancjgren65.buzz/cjg</a>
 
 ### 超级福利社区地址发布页
-### 【地址1】：https://chaojifuli78.buzz/chaook
+### 【地址1】：<a href="https://chaojifuli78.buzz/chaook" target="_blank">https://chaojifuli78.buzz/chaook</a>
+
+### 91国产精品地址发布页
+### 【地址1】：<a href="https://91guochanjp75.buzz/haoping" target="_blank">https://91guochanjp75.buzz/haoping</a>
+
+### 粉嫩小姐姐地址发布页
+### 【地址1】：<a href="https://fennenxiaojj35.buzz/fennenxiaojj" target="_blank">https://fennenxiaojj35.buzz/fennenxiaojj</a>
+
+### 黄瓜社区地址发布页
+### 【地址1】：<a href="https://nancjgren65.buzz/cjg" target="_blank">https://nancjgren65.buzz/cjg</a>
+
+### 爆料网地址发布页
+### 【地址1】：<a href="https://baoliaowang92.buzz/haoliao" target="_blank">https://baoliaowang92.buzz/haoliao</a>
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
