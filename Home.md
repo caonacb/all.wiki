@@ -20,7 +20,7 @@
 ### 【地址1】：<a href="https://91guochanjp75.buzz/haoping" target="_blank">https://91guochanjp75.buzz/haoping</a>
 
 ### 粉嫩小姐姐地址发布页
-### 【地址1】：<a href="https://fennenxiaojj35.buzz/fennenxiaojj" target="_blank">https://fennenxiaojj35.buzz/fennenxiaojj</a>
+### 【地址1】：<a href="https://fennenxiaojj36.click/fennenxiaojj" target="_blank">https://fennenxiaojj36.click/fennenxiaojj</a>
 
 ### 黄瓜社区地址发布页
 ### 【地址1】：<a href="https://nancjgren65.buzz/cjg" target="_blank">https://nancjgren65.buzz/cjg</a>
