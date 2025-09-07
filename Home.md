@@ -5,7 +5,7 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 脱裤吧地址发布页
-### 【地址1】：<a href="https://tuobakubatuo.buzz/hhok" target="_blank">https://tuobakubatuo.buzz/hhok</a>
+### 【地址1】：<a href="https://tuobakubatuo8.click/hhok" target="_blank">https://tuobakubatuo8.click/hhok</a>
 
 ### 女仆公馆地址发布页
 ### 【地址1】：<a href="https://92h29s88uiou.buzz/haook" target="_blank">https://92h29s88uiou.buzz/haook</a>
