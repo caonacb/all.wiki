@@ -23,7 +23,7 @@
 ### 【地址1】：<a href="https://fennenxiaojj36.click/fennenxiaojj" target="_blank">https://fennenxiaojj36.click/fennenxiaojj</a>
 
 ### 黄瓜社区地址发布页
-### 【地址1】：<a href="https://nancjgren65.click/cjg" target="_blank">https://nancjgren65.click/cjg</a>
+### 【地址1】：<a href="https://caangbjicngdge.xyz/hgsq" target="_blank">https://caangbjicngdge.xyz/hgsq</a>
 
 ### 爆料网地址发布页
 ### 【地址1】：<a href="https://baoliaowang92.click/haoliao" target="_blank">https://baoliaowang92.click/haoliao</a>
